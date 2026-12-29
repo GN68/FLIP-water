@@ -1,0 +1,3 @@
+{
+	"workspace.ignoreSubmodules": false // why the hell is this default to true?!?!
+}

@@ -10,14 +10,10 @@ for _, item in pairs(love.filesystem.getDirectoryItems("core")) do
 	end
 end
 
-require("src.water")
-
 local love_errorhandler = love.errorhandler
-
 function love.errorhandler(msg)
-	if lldebugger then
-		error(msg, 2)
-	else
-		return love_errorhandler(msg)
-	end
+	if lldebugger then error(msg, 2)
+	else return love_errorhandler(msg) end
 end
+
+require("src.water")
