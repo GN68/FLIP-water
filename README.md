@@ -1,19 +1,27 @@
-# Love2D Template
-this repository is my personal love2D project template, its as simple as it gets with the handy extra APIs I use like:
-- Vectors API, 
-_additional math APIs like clamp, lerp, 
-- a type function that works with table via a custom metamethod `__type`
-- listFiles (lists the files in a given directory)
+# FLIP Water
+> [!IMPORTANT]
+> Wultuh im thirst, also dont forget to drink water
 
+This project is an implementation of FLIP/PIC fluid written in pure lua
 
-## Presiquites
-this template is made for VSCode with the following extensions needed, mainly for debugging:
-- tomblind.local-lua-debugger-vscode
-- sumneko.lua
+The link bellow is my reference for this entire project, using his amazing video as my guide, while avoiding checking his project's source code
 
-and with Sumneko lua's Love2D Addon enabled
+## How to Run
+- first you need to have **[Love2D](https://love2d.org/)** installed
+- then initialize a terminal at this directory and run the command bellow:
+```sh
+love src
+```
 
-Lua: Open Addon Manager > LOVE2D
+> [!NOTE]
+> I made this project use `window.getPosition()`, meaning wayland devs are shitting theirselves and ripping their spines off and are about to send continental ballistic missiles to my house for finding out the position of the window, **so run this project with the X11 video driver**
+> ```sh
+> SDL_VIDEODRIVER=X11 love src
+> ```
 
-## Missing Things
-this template dosent include any build functions, yet
+## References
+- www.youtube.com/watch?v=XmzBREkK8kY
+
+## Libraries used
+- [GNUI - my personal UI Library](https://github.com/gn68/GNUI)
+- [My Love2D Template](https://github.com/GN68/love2D-template)
