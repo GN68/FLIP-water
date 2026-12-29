@@ -20,7 +20,7 @@ love src
 > ```
 
 ## References
-- www.youtube.com/watch?v=XmzBREkK8kY
+- [18 - How to write a FLIP water / fluid simulation running in your browser](www.youtube.com/watch?v=XmzBREkK8kY)
 
 ## Libraries used
 - [GNUI - my personal UI Library](https://github.com/gn68/GNUI)
