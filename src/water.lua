@@ -7,7 +7,7 @@ local utils = require("lib.GNUI.utils")
 love.keyboard.setKeyRepeat(true)
 
 local GUI_SCALE = 2
-local SIDEBAR_WIDTH = 300
+local SIDEBAR_WIDTH = 350
 --──── WATER CONFIG ────────────────────────────────────────────--
 
 local SIM_AREA = vec(1024, 768)
@@ -341,57 +341,7 @@ panel = screen:parse({
 				},
 			},
 		},
-		{
-			name = "settingsMenu",
-			sizing = { "FILL", "FILL" },
-			layout = "VERTICAL",
-			padding = vec(10, 0, 5, 0),
-		},
-		{
-			sizing = { "FILL", "FIT" },
-			layout = "VERTICAL",
-			--
-			{
-				{
-					layout = "VERTICAL",
-					sizing = { "FILL", "FIT" },
-					{
-						{
-							text = "This project is an implementation of FLIP/PIC fluid written in pure lua",
-							sizing = { "FILL", "FIT" },
-							wrapText = true,
-							onPressed = function()
-								clearSim()
-							end,
-						},
-						{
-							text = "The link bellow is my reference for this entire project, using his amazing video as my guide, while avoiding checking his project's source code",
-							sizing = { "FILL", "FIT" },
-							wrapText = true,
-							onPressed = function()
-								clearSim()
-							end,
-						},
-						{
-							type="button",
-							text = "Ten Minute Phsics - How to write a FLIP water",
-							wrapText = true,
-							sizing = { "FILL", "FIT" },
-							onPressed = function()
-								love.system.openURL("www.youtube.com/watch?v=XmzBREkK8kY")
-							end,
-						},
-						{
-							type="button",
-							text = "[Github - Repository]",
-							wrapText = false,
-							sizing = { "FILL", "FIT" },
-							onPressed = function()
-								love.system.openURL("www.youtube.com/watch?v=XmzBREkK8kY")
-							end,
-						},
-					},
-				},
+		
 				{
 					layout = "HORIZONTAL",
 					sizing = { "FILL", "FIT" },
@@ -448,10 +398,60 @@ panel = screen:parse({
 						},
 					},
 				},
+		{
+			name = "settingsMenu",
+			sizing = { "FILL", "FILL" },
+			layout = "VERTICAL",
+			padding = vec(10, 0, 5, 0),
+		},
+		{
+			sizing = { "FILL", "FIT" },
+			layout = "VERTICAL",
+			--
+			{
 				{
-					text = " ",
+					layout = "VERTICAL",
 					sizing = { "FILL", "FIT" },
-					wrapText = false,
+					{
+						{
+							padding = vec(10,0,0,0),
+							textColor=vec(0.6,0.6,0.6),
+							text = "This project is an implementation of FLIP/PIC fluid written in pure lua",
+							sizing = { "FILL", "FIT" },
+							wrapText = true,
+							onPressed = function()
+								clearSim()
+							end,
+						},
+						{
+							padding = vec(10,0,0,0),
+							textColor=vec(0.6,0.6,0.6),
+							text = "The link bellow is my reference for this entire project, using his amazing video as my guide, while avoiding checking his project's source code",
+							sizing = { "FILL", "FIT" },
+							wrapText = true,
+							onPressed = function()
+								clearSim()
+							end,
+						},
+						{
+							type="button",
+							text = "Ten Minute Phsics - How to write a FLIP water",
+							wrapText = true,
+							sizing = { "FILL", "FIT" },
+							onPressed = function()
+								love.system.openURL("www.youtube.com/watch?v=XmzBREkK8kY")
+							end,
+						},
+						{
+							type="button",
+							text = "Github Repository",
+							wrapText = false,
+							sizing = { "FILL", "FIT" },
+							onPressed = function()
+								love.system.openURL("https://github.com/GN68/FLIP-water")
+							end,
+						},
+					},
 				},
 			},
 		},
