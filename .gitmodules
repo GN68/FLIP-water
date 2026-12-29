@@ -1,0 +1,3 @@
+[submodule "src/lib/GNUI"]
+	path = src/lib/GNUI
+	url = https://github.com/GN68/GNUI
